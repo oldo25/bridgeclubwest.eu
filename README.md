@@ -3,6 +3,12 @@
 Static site for Bridge Club West, built with [Eleventy](https://www.11ty.dev/) and
 deployed to GitHub Pages by GitHub Actions on every push to `main`.
 
+## Documentation
+
+- [Architecture](docs/architecture.md) — phases, where articles live, and the later editor
+- [Bridge](docs/bridge.md) — terms, scoring, and teaching order used on the site
+- [Reference sites](docs/sites.md) — what we take from other club and federation sites
+
 ## Development
 
 ```sh
